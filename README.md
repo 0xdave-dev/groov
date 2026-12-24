@@ -3,7 +3,7 @@
 適用於 Apple Silicon Mac 的黑膠唱盤音樂播放器。支援本機音樂、StreetVoice 單曲、專輯與播放清單，以及桌面佈景主題。
 
 **[下載 Groov for macOS（DMG）](https://github.com/0xdave-dev/groov/releases/latest/download/Groov-macos-arm64.dmg)**  
-**[下載 Groov for Windows（x64 安裝檔）](https://github.com/0xdave-dev/groov/releases/latest/download/Groov-windows-x64.exe)**
+**[下載 Groov for Windows（x64 安裝檔）](https://github.com/0xdave-dev/groov/releases/download/v0.5.2/Groov-windows-x64.exe)**
 
 Mac 需要 Apple Silicon 與 macOS 13 或更新版本。打開 DMG 後，將 Groov 拖曳到「應用程式」，再從該資料夾啟動。安裝視窗使用 Finder 原生背景，圖示名稱會隨 macOS 淺色與深色模式自動調整。
 
